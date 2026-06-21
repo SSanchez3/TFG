@@ -1,0 +1,3 @@
+#define ALIGNMENT 64
+#define DEFAULT_SIZE (1 << 20)
+#define DEFAULT_THREADS 4
